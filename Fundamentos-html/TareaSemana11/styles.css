@@ -1,0 +1,145 @@
+.encabezado_titulo{
+    font-size: 2. 5sem;
+    color: whitesmoke;
+    margin-bottom: 0. sem;
+}
+
+.encabezado_parrafo{
+    font-size: 1.0 rem;
+    color: blue;
+}
+
+/* Configuración General */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    color: #444;
+    background-color: #f4f7f6;
+}
+
+/* Encabezado */
+header {
+    background: linear-gradient(135deg, #1558d4 0%, #2a5298 100%);
+    color: white;
+    padding: 1rem 1rem;
+    text-align: center;
+}
+
+.encabezado_titulo {
+    font-size: 3rem; /* Corregido el espacio */
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.encabezado_parrafo {
+    font-size: 1.2rem;
+    color: #d1d1d1;
+}
+
+/* Navegación */
+nav {
+    background-color: #130468;
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #00d4ff;
+}
+
+/* Contenido Principal */
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+section {
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+h2 {
+    color: #1e3c72;
+    border-left: 5px solid #00d4ff;
+    padding-left: 10px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #f9f9f9;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 5px;
+    border-left: 3px solid #2a5298;
+}
+
+/* Formulario */
+.contenedor-formulario {
+    background: #f1f1f1;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.grupo-input {
+    margin-bottom: 15px;
+}
+
+.grupo-input label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.grupo-input input, .grupo-input textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; /* Importante para el ancho */
+}
+
+.boton-enviar {
+    background-color: #1e3c72;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s;
+}
+
+.boton-enviar:hover {
+    background-color: #00d4ff;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #333;
+    color: white;
+    margin-top: 40px;
+}

@@ -1,0 +1,6 @@
+react next angular
+
+renderizado
+semantica
+/  este es un slash
+ctrl + space ---> para ver los tipos de input

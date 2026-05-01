@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inteligencia Artificial</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1 class="encabezado_titulo" id="titulo">Inteligencia Artificial</h1>
+        <p class="encabezado_parrafo">Contenido de la pagina sobre inteligencia artificial</p>
+    </header>
+
+    <nav>
+        <a href="#que-es">Qué es la IA</a>
+        <a href="#tipos">Tipos de IA</a>
+        <a href="#aplicaciones">Aplicaciones</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+    
+    <main>
+        <section id="que-es">
+            <h2>Que es la inteligencia artificial</h2>
+            <p>La Inteligencia Artificial (IA) es, en esencia, la capacidad de un sistema informático para imitar funciones cognitivas humanas, como el aprendizaje, el razonamiento, la resolución de problemas y la percepción.
+            A diferencia de un programa de software tradicional que sigue una lista estricta de instrucciones ("si pasa A, haz B"), la IA utiliza algoritmos y grandes cantidades de datos para identificar patrones y tomar decisiones por sí misma.</p>
+        </section>
+        <section id="tipos">
+            <h2>Tipos de inteligencia Artificial</h2>
+            <ul>
+                <li><strong>IA Débil o Estrecha</strong>Diseñada para una tarea específica. No tiene conciencia ni comprensión real fuera de su función.</li>
+                <li><strong>IA Fuerte (AGI)</strong>Una inteligencia hipotética que igualaría o superaría al ser humano en cualquier tarea intelectual.</li>
+                <li><strong>IA Generativa</strong>Una rama reciente capaz de crear contenido nuevo (texto, imágenes, música) a partir de lo que ha aprendido.</li>
+            </ul>
+        </section>
+        <section id="aplicaciones">
+            <h2>Aplicaciones de la inteligencia artificial</h2>
+            <p>1. Salud y Medicina Personalizada
+                La IA está redefiniendo el cuidado del paciente, pasando de un enfoque reactivo a uno puramente preventivo.  
+                Diagnóstico temprano: Modelos de aprendizaje profundo analizan radiografías y resonancias con una precisión superior a la humana, detectando enfermedades como el cáncer en etapas iniciales.  
+                Descubrimiento de fármacos: Se utiliza la IA para simular cómo reaccionarán nuevas moléculas, reduciendo años de investigación a solo meses.  
+                Cirugía robótica: Robots asistidos por IA física realizan procedimientos complejos con una precisión milimétrica, minimizando los tiempos de recuperación.  
+
+                2. IA Agéntica y Productividad Empresarial
+                En 2026, las empresas han pasado de usar simples chats a emplear agentes autónomos.
+                Flujos de trabajo autónomos: Estos agentes no solo responden preguntas, sino que ejecutan tareas: pueden planificar una campaña de marketing, redactar los correos, segmentar la audiencia y analizar los resultados sin intervención constante.  
+                Atención al cliente "Conserje": Los chatbots tradicionales han sido reemplazados por asistentes proactivos que resuelven problemas antes de que el usuario los reporte.  
+                Optimización de la cadena de suministro: Algoritmos predictivos gestionan inventarios en tiempo real, reduciendo el desperdicio de alimentos y recursos.
+
+                3. Creatividad e IA Multimodal
+                La IA generativa ha evolucionado hacia la multimodalidad, integrando texto, audio, imagen y video de forma fluida.  
+                Producción audiovisual: Herramientas como Sora 2 o Veo 3 permiten crear videos cinematográficos con diálogos y coherencia emocional a partir de un simple guion.
+                Diseño Industrial: La IA colabora con ingenieros para crear materiales autoajustables y polímeros con memoria que se adaptan al entorno.
+                Educación adaptativa: Plataformas como NotebookLM personalizan el aprendizaje, convirtiendo libros de texto en tutores interactivos que explican conceptos según el nivel del estudiante.
+
+                4. Sostenibilidad y Medio Ambiente
+                La IA es una herramienta crítica en la lucha contra el cambio climático.  
+                Predicción de desastres: Modelos avanzados anticipan huracanes, incendios o inundaciones con días de antelación, salvando miles de vidas.  
+                Gestión energética: Las redes eléctricas inteligentes distribuyen la energía de manera eficiente, integrando fuentes renovables de forma óptima.  
+                Agricultura de precisión: Drones con IA identifican plagas y optimizan el uso de agua y fertilizantes planta por planta.</p>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <div class="contenedor-formulario">
+                <form id="miFormulario">
+                    <div class="grupo-input">
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                    </div>
+                    <div class="grupo-input">
+                        <label for="email">Correo Electrónico:</label>
+                        <input type="email" id="email" name="email" placeholder="Tu correo" required>
+                    </div>
+                    <div class="grupo-input">
+                        <label for="mensaje">Mensaje:</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="boton-enviar">Enviar Mensaje</button>
+                </form>
+                <p id="confirmacion" style="color: green; font-weight: bold; display: none;"></p>
+            </div>
+        </section>
+
+      
+    </main>
+    
+    <footer>
+        <p>2026 Inteligencia artificial -- derechos reservados </p>
+    </footer>
+<script src="main.js"></script>
+</body>
+</html>
